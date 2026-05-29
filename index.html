@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>AI Business Assistant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#070b14;
+    color:#e5e7eb;
+    line-height:1.7;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 70px;
+    background:rgba(255,255,255,0.04);
+    backdrop-filter:blur(14px);
+    position:sticky;
+    top:0;
+    z-index:10;
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+nav a{
+    color:#cbd5e1;
+    text-decoration:none;
+    margin-left:22px;
+}
+.hero{
+    padding:130px 20px;
+    text-align:center;
+    background:radial-gradient(circle at top,#4f46e5,#070b14 60%);
+}
+.hero h1{
+    font-size:58px;
+    max-width:900px;
+    margin:0 auto 20px;
+}
+.hero p{
+    max-width:850px;
+    margin:auto;
+    font-size:20px;
+    color:#c7d2fe;
+}
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 30px;
+    background:linear-gradient(135deg,#4f46e5,#06b6d4);
+    color:white;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:bold;
+}
+.section{
+    max-width:1150px;
+    margin:auto;
+    padding:85px 25px;
+}
+h2{
+    font-size:34px;
+    margin-bottom:18px;
+}
+p{
+    color:#9ca3af;
+}
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+    margin-top:35px;
+}
+.card{
+    background:rgba(255,255,255,0.045);
+    border:1px solid rgba(255,255,255,0.08);
+    padding:28px;
+    border-radius:18px;
+}
+.card h3{
+    color:white;
+}
+.price{
+    font-size:30px;
+    color:#22c55e;
+    font-weight:bold;
+}
+input,select{
+    width:70%;
+    padding:14px;
+    margin:10px 0;
+    border-radius:10px;
+    border:none;
+    background:#111827;
+    color:white;
+}
+button{
+    padding:14px 24px;
+    border:none;
+    border-radius:10px;
+    background:#22c55e;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+.demo-box{
+    background:rgba(255,255,255,0.045);
+    border:1px solid rgba(255,255,255,0.08);
+    padding:35px;
+    border-radius:20px;
+}
+footer{
+    padding:50px;
+    text-align:center;
+    color:#64748b;
+}
+@media(max-width:800px){
+    .grid{grid-template-columns:1fr;}
+    nav{padding:18px 25px;}
+    .hero h1{font-size:38px;}
+    input,select{width:95%;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div><b>AI Business Assistant</b></div>
+    <div>
+        <a href="#about">О продукте</a>
+        <a href="#problems">Проблемы</a>
+        <a href="#pricing">Цены</a>
+        <a href="#demo">Демо</a>
+        <a href="#contact">Контакты</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <h1>AI-менеджер, который помогает бизнесу не терять клиентов</h1>
+    <p>
+        Мы создаём интеллектуальную систему общения с клиентами, которая отвечает на вопросы,
+        консультирует, помогает с записью, объясняет услуги и работает 24/7 без выходных.
+        Это не просто чат-бот, а виртуальный администратор для малого бизнеса.
+    </p>
+    <a class="btn" href="#demo">Попробовать демо</a>
+</div>
+
+<div class="section" id="about">
+    <h2>Что это такое</h2>
+    <p>
+        AI Business Assistant — это цифровой помощник для бизнеса. Он берёт на себя первую линию общения
+        с клиентами: отвечает на вопросы, рассказывает про услуги, цены, график работы, доставку,
+        запись и помогает довести человека до покупки или заявки.
+    </p>
+    <p>
+        Большинство клиентов не хотят ждать. Если бизнес отвечает через час, клиент часто уже уходит
+        к конкуренту. Наша система решает эту проблему: AI отвечает мгновенно, спокойно и в стиле вашего бренда.
+    </p>
+</div>
+
+<div class="section" id="problems">
+    <h2>Какие проблемы мы решаем</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Потерянные заявки</h3>
+            <p>Клиент написал, но не получил ответ вовремя. AI отвечает сразу и удерживает интерес клиента.</p>
+        </div>
+
+        <div class="card">
+            <h3>Перегрузка администратора</h3>
+            <p>Много одинаковых вопросов забирают время. AI берёт на себя рутину и освобождает людей.</p>
+        </div>
+
+        <div class="card">
+            <h3>Ночные обращения</h3>
+            <p>Клиенты пишут вечером и ночью. AI продолжает работать, даже когда команда отдыхает.</p>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Для кого подходит</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>☕ Кафе и рестораны</h3>
+            <p>Меню, доставка, бронирование столов, график работы и ответы на частые вопросы.</p>
+        </div>
+
+        <div class="card">
+            <h3>💈 Барбершопы</h3>
+            <p>Запись клиентов, цены на услуги, свободные слоты, консультации по мастерам.</p>
+        </div>
+
+        <div class="card">
+            <h3>💅 Салоны красоты</h3>
+            <p>Услуги, стоимость, запись, консультация и ответы клиентам без задержек.</p>
+        </div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Почему бизнесу это выгодно</h2>
+    <p>
+        Обычный администратор стоит дорого, а AI-ассистент работает постоянно и стоит намного дешевле.
+        Он не заменяет полностью людей, но закрывает самую скучную и повторяющуюся часть работы:
+        ответы на одинаковые вопросы.
+    </p>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Быстрее ответы</h3>
+            <p>Клиент получает реакцию сразу, а не через 20–60 минут.</p>
+        </div>
+
+        <div class="card">
+            <h3>Больше доверия</h3>
+            <p>Когда бизнес отвечает быстро, клиенту проще принять решение и оставить заявку.</p>
+        </div>
+
+        <div class="card">
+            <h3>Меньше расходов</h3>
+            <p>AI дешевле постоянного сотрудника и может работать без перерывов.</p>
+        </div>
+    </div>
+</div>
+
+<div class="section" id="pricing">
+    <h2>Тарифы</h2>
+    <p>Мы сделали простые тарифы, чтобы бизнес мог начать без больших вложений.</p>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Start</h3>
+            <div class="price">$10 / мес</div>
+            <p>Базовый AI-ассистент для ответов на частые вопросы.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pro</h3>
+            <div class="price">$25 / мес</div>
+            <p>Настройка под стиль бизнеса, улучшенные ответы и больше сценариев.</p>
+        </div>
+
+        <div class="card">
+            <h3>Business</h3>
+            <div class="price">$50 / мес</div>
+            <p>Полная настройка под компанию, расширенные ответы и поддержка.</p>
+        </div>
+    </div>
+</div>
+
+<div class="section" id="demo">
+    <h2>Демо AI</h2>
+    <p>Выберите тип бизнеса и напишите сообщение так, как будто вы клиент.</p>
+
+    <div class="demo-box">
+        <select id="client">
+            <option value="cafe">☕ Кафе</option>
+            <option value="barbershop">💈 Барбершоп</option>
+        </select>
+
+        <br>
+
+        <input id="msg" placeholder="Например: сколько стоит стрижка?">
+
+        <button onclick="send()">Отправить</button>
+
+        <div id="out"></div>
+    </div>
+</div>
+
+<div class="section" id="contact">
+    <h2>Связаться с нами для подключения</h2>
+    <p>
+        Если вы хотите подключить AI-ассистента для своего бизнеса, напишите нам.
+        Мы поможем настроить ответы под ваши услуги, цены, стиль общения и формат работы.
+    </p>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Telegram</h3>
+            <p>Быстрая связь, обсуждение подключения и настройка проекта.</p>
+            <a href="https://t.me/your_username" target="_blank">
+                <button>Написать в Telegram</button>
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Discord</h3>
+            <p>Консультации, поддержка и общение по проекту.</p>
+            <a href="https://discord.gg/your_invite" target="_blank">
+                <button>Перейти в Discord</button>
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Заявка</h3>
+            <p>Оставьте данные, и мы свяжемся с вами для настройки.</p>
+            <input id="name" placeholder="Ваше имя">
+            <input id="business" placeholder="Тип бизнеса">
+            <input id="contactInput" placeholder="Telegram / Discord">
+            <button onclick="sendLead()">Отправить заявку</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    AI Business Assistant — автоматизация общения для малого бизнеса
+</footer>
+
+<script>
+async function send(){
+    let msg = document.getElementById("msg").value;
+    let client = document.getElementById("client").value;
+
+    let res = await fetch("/chat", {
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({message:msg, client:client})
+    });
+
+    let data = await res.json();
+
+    document.getElementById("out").innerHTML +=
+    "<p><b>Клиент:</b> " + msg + "</p>" +
+    "<p><b>AI:</b> " + data.answer + "</p><hr>";
+}
+
+async function sendLead(){
+    let name = document.getElementById("name").value;
+    let business = document.getElementById("business").value;
+    let contact = document.getElementById("contactInput").value;
+
+    await fetch("/lead", {
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({
+            name:name,
+            business:business,
+            contact:contact
+        })
+    });
+
+    alert("Заявка отправлена!");
+}
+</script>
+
+</body>
+</html>
